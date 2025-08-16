@@ -1,0 +1,4 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2020,A,0,AMR Surveillance National Coordinating Center,SH_BLD_ECOLI,430,PT,2025-05-28T00:00:00,Q1 2020 - Q4 2020,,40.0
+2020,A,0,AMR Surveillance National Coordinating Center,SH_BLD_MRSA,430,PT,2025-05-28T00:00:00,Q1 2021 - Q4 2021,"Since 2021, proportions are only considered for countries, territories and areas reporting ≥ 10 bacteriologically confirmed bloodstream infections with antimicrobial susceptibility test results in one calendar year.",12.9
+2021,A,0,AMR Surveillance National Coordinating Center,SH_BLD_MRSA,430,PT,2025-05-28T00:00:00,Q1 2021 - Q4 2021,"Since 2021, proportions are only considered for countries, territories and areas reporting ≥ 10 bacteriologically confirmed bloodstream infections with antimicrobial susceptibility test results in one calendar year.",5.88235

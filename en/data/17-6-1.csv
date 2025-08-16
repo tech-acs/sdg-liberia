@@ -1,0 +1,29 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2008,A,0,Data based on the ITU DataHub,IT_NET_BBND,430,PER_100_POP,2025-03-03T00:00:00,2022,,0.00288
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,430,PER_100_POP,2025-03-03T00:00:00,2022,,0.0038
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,430,PER_100_POP,2025-03-03T00:00:00,2022,,0.00458
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,430,PER_100_POP,2025-03-03T00:00:00,2022,,0.00149
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,430,PER_100_POP,2025-03-03T00:00:00,2022,,0.01198
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,430,PER_100_POP,2025-03-03T00:00:00,2022,,0.11364
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,430,PER_100_POP,2025-03-03T00:00:00,2022,,0.13146
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,430,PER_100_POP,2025-03-03T00:00:00,2022,,0.15023
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,430,PER_100_POP,2025-03-03T00:00:00,2022,,0.16822
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,430,PER_100_POP,2025-03-03T00:00:00,2022,,0.18561
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,430,PER_100_POP,2025-03-03T00:00:00,2022,,0.21809
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,430,PER_100_POP,2025-03-03T00:00:00,2022,,0.25245
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,430,PER_100_POP,2025-03-03T00:00:00,2022,,0.24718
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,430,PER_100_POP,2025-03-03T00:00:00,2022,,0.27467
+2008,A,0,ITU estimate.,IT_NET_BBNDN,430,NUMBER,2025-03-24T00:00:00,2022,Data represents three major service provider. Very limited fixed broadband,110.0
+2009,A,0,ITU estimate.,IT_NET_BBNDN,430,NUMBER,2025-03-24T00:00:00,2022,Data represents three major service provider. Very limited fixed broadband,150.0
+2010,A,0,ITU estimate.,IT_NET_BBNDN,430,NUMBER,2025-03-24T00:00:00,2022,Data represents three major service provider. Very limited fixed broadband,186.0
+2011,A,0,ITU estimate.,IT_NET_BBNDN,430,NUMBER,2025-03-24T00:00:00,2022,Data represents three major service provider. Very limited fixed broadband,63.0
+2012,A,0,ITU estimate.,IT_NET_BBNDN,430,NUMBER,2025-03-24T00:00:00,2022,Data represents three major service provider. Very limited fixed broadband,524.0
+2013,A,0,ITU estimate.,IT_NET_BBNDN,430,NUMBER,2025-03-24T00:00:00,2022,Data represents three major service provider. Very limited fixed broadband,5080.0
+2014,A,0,ITU estimate.,IT_NET_BBNDN,430,NUMBER,2025-03-24T00:00:00,2022,Data represents three major service provider. Very limited fixed broadband,6000.0
+2015,A,0,ITU estimate.,IT_NET_BBNDN,430,NUMBER,2025-03-24T00:00:00,2022,Data represents three major service provider. Very limited fixed broadband,7000.0
+2016,A,0,ITU estimate.,IT_NET_BBNDN,430,NUMBER,2025-03-24T00:00:00,2022,Data represents three major service provider. Very limited fixed broadband,8000.0
+2017,A,0,ITU estimate.,IT_NET_BBNDN,430,NUMBER,2025-03-24T00:00:00,2022,Data represents three major service provider. Very limited fixed broadband,9000.0
+2019,A,0,ITU estimate.,IT_NET_BBNDN,430,NUMBER,2025-03-24T00:00:00,2022,Data represents three major service provider. Very limited fixed broadband,11000.0
+2020,A,0,ITU estimate.,IT_NET_BBNDN,430,NUMBER,2025-03-24T00:00:00,2022,Data represents three major service provider. Very limited fixed broadband,13000.0
+2021,A,0,ITU estimate.,IT_NET_BBNDN,430,NUMBER,2025-03-24T00:00:00,2022,Data represents three major service provider. Very limited fixed broadband,13000.0
+2022,A,0,ITU estimate.,IT_NET_BBNDN,430,NUMBER,2025-03-24T00:00:00,2022,Data represents three major service provider. Very limited fixed broadband,14759.0

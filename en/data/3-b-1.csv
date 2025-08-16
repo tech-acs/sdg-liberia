@@ -1,0 +1,44 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2000,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,46.0
+2001,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,42.0
+2002,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,39.0
+2003,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,35.0
+2004,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,31.0
+2005,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,60.0
+2006,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,60.0
+2007,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,65.0
+2008,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,75.0
+2009,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,81.0
+2010,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,70.0
+2011,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,77.0
+2012,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,80.0
+2013,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,80.0
+2014,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,63.0
+2015,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,65.0
+2016,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,73.0
+2017,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,80.0
+2018,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,80.0
+2019,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,70.0
+2020,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,65.0
+2021,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,66.0
+2022,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,78.0
+2023,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_DTP3,430,PT,2025-03-26T00:00:00,2023,,82.0
+2020,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_HPV,430,PT,2025-03-17T00:00:00,2023,The HPV vaccine has not been introduced in the national immunization schedule in the given country (or  group of countries),17.0
+2021,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_HPV,430,PT,2025-03-17T00:00:00,2023,The HPV vaccine has not been introduced in the national immunization schedule in the given country (or  group of countries),28.0
+2022,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_HPV,430,PT,2025-03-17T00:00:00,2023,The HPV vaccine has not been introduced in the national immunization schedule in the given country (or  group of countries),29.0
+2023,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_HPV,430,PT,2025-03-17T00:00:00,2023,The HPV vaccine has not been introduced in the national immunization schedule in the given country (or  group of countries),40.0
+2019,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_MCV2,430,PT,2025-03-17T00:00:00,2023,MCV2 have not been introduced in the national immunization schedule in the given country (or  group of countries),13.0
+2020,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_MCV2,430,PT,2025-03-17T00:00:00,2023,MCV2 have not been introduced in the national immunization schedule in the given country (or  group of countries),30.0
+2021,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_MCV2,430,PT,2025-03-17T00:00:00,2023,MCV2 have not been introduced in the national immunization schedule in the given country (or  group of countries),35.0
+2022,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_MCV2,430,PT,2025-03-17T00:00:00,2023,MCV2 have not been introduced in the national immunization schedule in the given country (or  group of countries),59.0
+2023,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_MCV2,430,PT,2025-03-17T00:00:00,2023,MCV2 have not been introduced in the national immunization schedule in the given country (or  group of countries),60.0
+2014,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_PCV3,430,PT,2025-03-17T00:00:00,2023,The PCV3 vaccine has not been introduced in the national immunization schedule in the given country (or  group of countries),25.0
+2015,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_PCV3,430,PT,2025-03-17T00:00:00,2023,The PCV3 vaccine has not been introduced in the national immunization schedule in the given country (or  group of countries),36.0
+2016,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_PCV3,430,PT,2025-03-17T00:00:00,2023,The PCV3 vaccine has not been introduced in the national immunization schedule in the given country (or  group of countries),73.0
+2017,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_PCV3,430,PT,2025-03-17T00:00:00,2023,The PCV3 vaccine has not been introduced in the national immunization schedule in the given country (or  group of countries),78.0
+2018,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_PCV3,430,PT,2025-03-17T00:00:00,2023,The PCV3 vaccine has not been introduced in the national immunization schedule in the given country (or  group of countries),78.0
+2019,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_PCV3,430,PT,2025-03-17T00:00:00,2023,The PCV3 vaccine has not been introduced in the national immunization schedule in the given country (or  group of countries),68.0
+2020,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_PCV3,430,PT,2025-03-17T00:00:00,2023,The PCV3 vaccine has not been introduced in the national immunization schedule in the given country (or  group of countries),65.0
+2021,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_PCV3,430,PT,2025-03-17T00:00:00,2023,The PCV3 vaccine has not been introduced in the national immunization schedule in the given country (or  group of countries),65.0
+2022,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_PCV3,430,PT,2025-03-17T00:00:00,2023,The PCV3 vaccine has not been introduced in the national immunization schedule in the given country (or  group of countries),74.0
+2023,A,0,"WHO/UNICEF coverage estimates 2023 revision, July 2024",SH_ACS_PCV3,430,PT,2025-03-17T00:00:00,2023,The PCV3 vaccine has not been introduced in the national immunization schedule in the given country (or  group of countries),80.0

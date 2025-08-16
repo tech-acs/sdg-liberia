@@ -1,0 +1,7 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2007,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Liberia - Household Income and Expenditure survey 2016- World Bank SSAPOV serie,SH_XPD_EARN10,430,PT,2024-12-03T00:00:00,2016,7.86
+2014,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Liberia - Household Income and Expenditure survey 2016- World Bank SSAPOV serie,SH_XPD_EARN10,430,PT,2024-12-03T00:00:00,2016,22.33
+2016,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Liberia - Household Income and Expenditure survey 2016- World Bank SSAPOV serie,SH_XPD_EARN10,430,PT,2024-12-03T00:00:00,2016,6.75
+2007,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Liberia - Household Income and Expenditure survey 2016- World Bank SSAPOV serie,SH_XPD_EARN25,430,PT,2024-12-03T00:00:00,2016,1.6
+2014,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Liberia - Household Income and Expenditure survey 2016- World Bank SSAPOV serie,SH_XPD_EARN25,430,PT,2024-12-03T00:00:00,2016,6.17
+2016,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Liberia - Household Income and Expenditure survey 2016- World Bank SSAPOV serie,SH_XPD_EARN25,430,PT,2024-12-03T00:00:00,2016,1.13

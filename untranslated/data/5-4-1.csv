@@ -1,0 +1,19 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,URBANISATION,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2010,A,0,Liberia Institute of Statistics and Geo-Information Services (LISGIS) based on Labour Force Survey 2010,SL_DOM_TSPD,430,F,Y_GE15,None,PT,2025-03-13T00:00:00,2010,6.29234
+2010,A,0,Liberia Institute of Statistics and Geo-Information Services (LISGIS) based on Labour Force Survey 2010,SL_DOM_TSPD,430,F,Y_GE15,R,PT,2025-03-13T00:00:00,2010,5.90321
+2010,A,0,Liberia Institute of Statistics and Geo-Information Services (LISGIS) based on Labour Force Survey 2010,SL_DOM_TSPD,430,F,Y_GE15,U,PT,2025-03-13T00:00:00,2010,6.65203
+2010,A,0,Liberia Institute of Statistics and Geo-Information Services (LISGIS) based on Labour Force Survey 2010,SL_DOM_TSPD,430,M,Y_GE15,None,PT,2025-03-13T00:00:00,2010,2.57656
+2010,A,0,Liberia Institute of Statistics and Geo-Information Services (LISGIS) based on Labour Force Survey 2010,SL_DOM_TSPD,430,M,Y_GE15,R,PT,2025-03-13T00:00:00,2010,2.71244
+2010,A,0,Liberia Institute of Statistics and Geo-Information Services (LISGIS) based on Labour Force Survey 2010,SL_DOM_TSPD,430,M,Y_GE15,U,PT,2025-03-13T00:00:00,2010,2.45194
+2010,A,0,Liberia Institute of Statistics and Geo-Information Services (LISGIS) based on Labour Force Survey 2010,SL_DOM_TSPDCW,430,F,Y_GE15,None,PT,2025-03-13T00:00:00,2010,1.33057
+2010,A,0,Liberia Institute of Statistics and Geo-Information Services (LISGIS) based on Labour Force Survey 2010,SL_DOM_TSPDCW,430,F,Y_GE15,R,PT,2025-03-13T00:00:00,2010,1.31599
+2010,A,0,Liberia Institute of Statistics and Geo-Information Services (LISGIS) based on Labour Force Survey 2010,SL_DOM_TSPDCW,430,F,Y_GE15,U,PT,2025-03-13T00:00:00,2010,1.34409
+2010,A,0,Liberia Institute of Statistics and Geo-Information Services (LISGIS) based on Labour Force Survey 2010,SL_DOM_TSPDCW,430,M,Y_GE15,None,PT,2025-03-13T00:00:00,2010,0.46974
+2010,A,0,Liberia Institute of Statistics and Geo-Information Services (LISGIS) based on Labour Force Survey 2010,SL_DOM_TSPDCW,430,M,Y_GE15,R,PT,2025-03-13T00:00:00,2010,0.51453
+2010,A,0,Liberia Institute of Statistics and Geo-Information Services (LISGIS) based on Labour Force Survey 2010,SL_DOM_TSPDCW,430,M,Y_GE15,U,PT,2025-03-13T00:00:00,2010,0.43005
+2010,A,0,Liberia Institute of Statistics and Geo-Information Services (LISGIS) based on Labour Force Survey 2010,SL_DOM_TSPDDC,430,F,Y_GE15,None,PT,2025-03-13T00:00:00,2010,4.96177
+2010,A,0,Liberia Institute of Statistics and Geo-Information Services (LISGIS) based on Labour Force Survey 2010,SL_DOM_TSPDDC,430,F,Y_GE15,R,PT,2025-03-13T00:00:00,2010,4.58722
+2010,A,0,Liberia Institute of Statistics and Geo-Information Services (LISGIS) based on Labour Force Survey 2010,SL_DOM_TSPDDC,430,F,Y_GE15,U,PT,2025-03-13T00:00:00,2010,5.30794
+2010,A,0,Liberia Institute of Statistics and Geo-Information Services (LISGIS) based on Labour Force Survey 2010,SL_DOM_TSPDDC,430,M,Y_GE15,None,PT,2025-03-13T00:00:00,2010,2.10682
+2010,A,0,Liberia Institute of Statistics and Geo-Information Services (LISGIS) based on Labour Force Survey 2010,SL_DOM_TSPDDC,430,M,Y_GE15,R,PT,2025-03-13T00:00:00,2010,2.19791
+2010,A,0,Liberia Institute of Statistics and Geo-Information Services (LISGIS) based on Labour Force Survey 2010,SL_DOM_TSPDDC,430,M,Y_GE15,U,PT,2025-03-13T00:00:00,2010,2.0219

@@ -1,0 +1,17 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2005,A,0,Central Government Sector (excl. social security funds),IMF,GR_G14_GDP,430,PT,2025-03-26T00:00:00,2013,12.19819646
+2006,A,0,Central Government Sector (excl. social security funds),IMF,GR_G14_GDP,430,PT,2025-03-26T00:00:00,2013,11.29161971
+2007,A,0,Central Government Sector (excl. social security funds),IMF,GR_G14_GDP,430,PT,2025-03-26T00:00:00,2013,15.75309215
+2008,A,0,Central Government Sector (excl. social security funds),IMF,GR_G14_GDP,430,PT,2025-03-26T00:00:00,2013,19.09153042
+2010,A,0,Central Government Sector (excl. social security funds),IMF,GR_G14_GDP,430,PT,2025-03-26T00:00:00,2013,22.13641264
+2011,A,0,Central Government Sector (excl. social security funds),IMF,GR_G14_GDP,430,PT,2025-03-26T00:00:00,2013,23.36904588
+2012,A,0,Central Government Sector (excl. social security funds),IMF,GR_G14_GDP,430,PT,2025-03-26T00:00:00,2013,26.28715104
+2013,A,0,Central Government Sector (excl. social security funds),IMF,GR_G14_GDP,430,PT,2025-03-26T00:00:00,2013,26.36616313
+2005,A,6,Central Government Sector (excl. social security funds),IMF,GR_G14_XDC,430,CUR_LCU,2025-03-26T00:00:00,2013,82.34445545
+2006,A,6,Central Government Sector (excl. social security funds),IMF,GR_G14_XDC,430,CUR_LCU,2025-03-26T00:00:00,2013,85.473326
+2007,A,6,Central Government Sector (excl. social security funds),IMF,GR_G14_XDC,430,CUR_LCU,2025-03-26T00:00:00,2013,148.341219
+2008,A,6,Central Government Sector (excl. social security funds),IMF,GR_G14_XDC,430,CUR_LCU,2025-03-26T00:00:00,2013,206.89152
+2010,A,6,Central Government Sector (excl. social security funds),IMF,GR_G14_XDC,430,CUR_LCU,2025-03-26T00:00:00,2013,285.9767231
+2011,A,6,Central Government Sector (excl. social security funds),IMF,GR_G14_XDC,430,CUR_LCU,2025-03-26T00:00:00,2013,359.947916
+2012,A,6,Central Government Sector (excl. social security funds),IMF,GR_G14_XDC,430,CUR_LCU,2025-03-26T00:00:00,2013,458.9316396
+2013,A,6,Central Government Sector (excl. social security funds),IMF,GR_G14_XDC,430,CUR_LCU,2025-03-26T00:00:00,2013,517.1970192

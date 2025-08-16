@@ -1,0 +1,7 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2020,A,0,"National Water, Sanitation and Hygiene Commission",EN_H2O_OPAMBQ,430,PT,2025-03-25T00:00:00,2017-2019,100.0
+2023,A,0,"National Water, Sanitation and Hygiene Commission",EN_H2O_OPAMBQ,430,PT,2025-03-25T00:00:00,2017-2019,100.0
+2020,A,0,"National Water, Sanitation and Hygiene Commission",EN_H2O_RVAMBQ,430,PT,2025-03-25T00:00:00,2017-2019,33.33
+2023,A,0,"National Water, Sanitation and Hygiene Commission",EN_H2O_RVAMBQ,430,PT,2025-03-25T00:00:00,2017-2019,33.33
+2020,A,0,"National Water, Sanitation and Hygiene Commission",EN_H2O_WBAMBQ,430,PT,2025-03-25T00:00:00,2017-2019,50.0
+2023,A,0,"National Water, Sanitation and Hygiene Commission",EN_H2O_WBAMBQ,430,PT,2025-03-25T00:00:00,2017-2019,50.0
